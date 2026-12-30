@@ -18,7 +18,7 @@ workflow, and each one already bundles the Rust core.
 
 | Repository | What it holds |
 |---|---|
-| [alexandria-api](https://github.com/artur-rios/alexandria-api) | The Rust core, the REST/JSON server, and the FFI surface. |
+| [alexandria-api](https://github.com/artur-rios/alexandria-api) | The Rust core library and its C ABI, the FFI surface the desktop front-end calls in process. |
 | [alexandria-ui](https://github.com/artur-rios/alexandria-ui) | The Flutter desktop front-end and the release packaging. |
 | [alexandria-docs](https://github.com/artur-rios/alexandria-docs) | This site. |
 
