@@ -1,5 +1,5 @@
 # The docs site of Alexandria (the catalog's alexandria-docs, served at docs.artur-rios.tech/alexandria-docs): a Hugo
-# site with the Docsy theme, built in a pinned Hugo image and served by static-web-server. It is the
+# site with the Docsy theme, built with a pinned Hugo release and served by static-web-server. It is the
 # templates/site-hugo Dockerfile of yggdrasil, with the difference marked below. The repository has no other image, so
 # this is the `Dockerfile` that yggdrasil's stacks/alexandria-docs.yml builds by default.
 #
