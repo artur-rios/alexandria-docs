@@ -24,7 +24,7 @@
 #   from the PATH: the sass-embedded package of package.json. `npm ci` installs them all from package-lock.json, and the
 #   build puts node_modules/.bin on the PATH.
 
-FROM golang:1.26.10-bookworm@sha256:5de7c99eb78ca5e515a4c340235d0955ec5964a5071c492c15503d7c267da473 AS go
+FROM golang:1.27.5-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e AS go
 
 FROM hugomods/hugo:debian-node-lts-0.165.0@sha256:eef6a12572c8cf3fea72fb034606f3e6a0821368682139378608eabc94e67c87 AS build
 
@@ -57,7 +57,7 @@ RUN set -eu; \
     hugo --environment production --minify --gc --baseURL "$base" --destination /out; \
     test -s /out/index.html
 
-FROM joseluisq/static-web-server:2.44.3@sha256:ccf2d666ffe5f8ef2ec96bc40f07757605998c04b78f7d8fdb98a584dd4f5717
+FROM joseluisq/static-web-server:2.44.4@sha256:9816c7236b4ff2b591f0866870943efd56887803bf6fd4e7d7195790933b58d9
 
 # Declared again: an argument lives in the stage that declares it.
 ARG PUBLIC_PATH=
