@@ -101,9 +101,9 @@ sudo apt-get install libavformat-dev libavcodec-dev libavutil-dev \
 
 Windows needs a build of ffmpeg that ships `include/` and `lib/` — not just
 `bin/`. Most downloads labelled "essentials" ship the executables only and will
-not work. The repository's README walks through the options in detail:
+not work. The repository's contributing guide walks through the options in detail:
 
-**[alexandria-api — Building](https://github.com/artur-rios/alexandria-api#building)**
+**[alexandria-api — Prerequisites, Windows](https://github.com/artur-rios/alexandria-api/blob/main/CONTRIBUTING.md#windows)**
 
 Then:
 
